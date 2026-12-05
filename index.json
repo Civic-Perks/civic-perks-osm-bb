@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BB",
+  "name": "Barbados"
+ },
+ "at": "2026-12-05T08:17:08Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 2786,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 2786,
+   "bytes": 222049
+  }
+ ],
+ "bytes": 222049,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 815,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 815,
+    "bytes": 58146
+   }
+  ],
+  "bytes": 58146,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bb",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
