@@ -12,3 +12,19 @@ the point, the name and the tag pair that draws it.
 `index.json` lists every part with its count, its size and the latitude band it covers
 (`south`/`north`), so a reader picks the band a street falls in. The dataset is built from the
 country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks repository.
+
+## Cities
+
+The cities and towns this repository names — **1 city**, **6 towns** and 808 smaller settlements, 815 rows in all:
+
+| City | Kind | Latitude | Longitude |
+| --- | --- | ---: | ---: |
+| Bridgetown | city | 13.0978 | -59.6184 |
+| Holetown | town | 13.1856 | -59.6373 |
+| Oistins | town | 13.0632 | -59.5422 |
+| Oistins | town | 13.0646 | -59.5428 |
+| Six Cross Roads | town | 13.1178 | -59.4770 |
+| Speightstown | town | 13.2498 | -59.6418 |
+| Speightstown | town | 13.2500 | -59.6424 |
+
+Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
