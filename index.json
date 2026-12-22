@@ -4,36 +4,49 @@
   "iso": "BB",
   "name": "Barbados"
  },
- "at": "2026-12-05T08:17:08Z",
+ "at": "2026-12-22T09:29:42Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 2786,
+ "count": 6035,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 2786,
-   "bytes": 222049
+   "count": 6035,
+   "bytes": 434413,
+   "south": 13.0457,
+   "north": 13.3348
   }
  ],
- "bytes": 222049,
+ "bytes": 434413,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 815,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 815,
-    "bytes": 58146
+    "bytes": 58154,
+    "south": 13.0486,
+    "north": 13.3289
    }
   ],
-  "bytes": 58146,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 58154
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:29:42Z",
+  "count": 280,
+  "routes": 21,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-bb",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 265
+ "cells": 360
 }

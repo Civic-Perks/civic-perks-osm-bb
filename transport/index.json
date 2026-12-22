@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BB",
+  "name": "Barbados"
+ },
+ "at": "2026-12-22T09:29:42Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 280,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 280,
+   "bytes": 22170,
+   "south": 13.0603,
+   "north": 13.3281
+  }
+ ],
+ "bytes": 22170,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 21,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 21,
+    "bytes": 3528
+   }
+  ],
+  "bytes": 3528,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
